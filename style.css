@@ -205,6 +205,8 @@ a {
 
 ul {
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 
@@ -457,25 +459,26 @@ ul {
      "fd fm sc fa"
      "fc fc fc fc";
     
-    width: 100%;
+    /* width: 100%; */
     background-color: var(--PrimaryShade);
     color: var(--PrimaryBase);
     min-height: 50vh;
     padding: 2rem;
     justify-items: center;
     align-items: center;
+    
  }
 
  .footer-container h4 {
     color: var(--tertiaryBase);
  }
 
-.socialmedia-container li {
+/* .socialmedia-container li {
     display: inline-block;
     margin: 0.5rem;
     padding: 0;    
    
-}
+} */
 
 .footer-design1 {
     display: grid;
@@ -490,6 +493,15 @@ ul {
 .socialmedia-container {
     display: grid;
     grid-area: sc;
+    
+}
+
+.socialmedia-container ul {
+    display: grid;
+    gap: 4rem;
+    justify-items: center;
+    align-items: center;
+    grid-template-columns: repeat(2,1fr);
 }
 
 .footer-address1 {
