@@ -138,6 +138,7 @@ label {
     resize: none;
     outline: none;
     
+    
 }
 
 table,tr,th,td {
@@ -205,6 +206,8 @@ a {
 
 ul {
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 
@@ -430,13 +433,16 @@ ul {
     display: inline-block;
     width: 100%;
     box-sizing: border-box;
-    padding: 1rem;
+    padding: 2rem;
+    outline: none;
+ 
 
 }
 
 .form input:focus {
     outline: none;
-    border-color: none;
+    
+  
 }
 
 
@@ -444,7 +450,7 @@ ul {
 
 /*  __ BACK TO TOP __ */
 .back-to-top {
-    margin-bottom: 2rem;
+    margin: 4rem;
 }
 
 /* _____ FOOTER SECITON _____ */
@@ -460,8 +466,7 @@ ul {
     width: 100%;
     background-color: var(--PrimaryShade);
     color: var(--PrimaryBase);
-    min-height: 50vh;
-    padding: 2rem;
+    min-height: 20vh;
     justify-items: center;
     align-items: center;
  }
@@ -470,12 +475,7 @@ ul {
     color: var(--tertiaryBase);
  }
 
-.socialmedia-container li {
-    display: inline-block;
-    margin: 0.5rem;
-    padding: 0;    
-   
-}
+
 
 .footer-design1 {
     display: grid;
@@ -490,6 +490,14 @@ ul {
 .socialmedia-container {
     display: grid;
     grid-area: sc;
+}
+
+.socialmedia-container ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 5rem;
 }
 
 .footer-address1 {
@@ -526,15 +534,18 @@ ul {
 .btn-primary:link, 
 .btn-primary:visited {
     color: var(--TertiaryBase);
-    background-color: var(--SecondaryBase);
-    border: 2px solid var(--SecondaryBase);
+    background-color: var(--GreyShade);
+    border: 2px solid var(--GreyShade);
+    opacity: 0.5;
+    
 }
 
 .btn-primary:hover,
 .btn-primary:active {
     color: var(--TertiaryBase);
-    background-color: var(--GreyShade);
-    border: 2px solid var(--GreyShade);
+    background-color: var(--GreyBase);
+    border: 2px solid var(--GreyBase);
+   
 }
 
 
@@ -558,15 +569,15 @@ ul {
 .btn-secondary:link,
 .btn-secondary:visited {
     color: var(--GreyBase);
-    background-color: var(--GreyTint);
-    border: 2px solid var(--GreyTint);
+    background-color: var(--GreyShade);
+    border: 2px solid var(--GreyShade);
 }
 
 .btn-secondary:active,
 .btn-secondary:hover {
     color: var(--GreyBase);
-    background-color: var(--GreyShade);
-    border: 2px solid var(--GreyShade);
+    background-color: var(--GreyTint);
+    border: 2px solid var(--GreyTint);
 }
 
 .btn-secondary-outline,
