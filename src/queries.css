@@ -51,10 +51,13 @@
         grid-column: 1 / 2;
     }
 
-    /* conbined section */
+      /* Combined section */
     .conbined-section {
-        grid-template-columns: repeat(4,1fr);
-        grid-template-areas: "cs1 cs1 cs1 cs2s";
+        grid-template-columns: 1fr;
+        grid-template-areas: "cs1" "cs2s";
+        overflow-x: auto;
+        white-space: nowrap;
+        max-width: 100%;
     }
 
 
@@ -125,14 +128,7 @@
     }
 
 
-    /* Combined section */
-    .conbined-section {
-        grid-template-columns: 1fr;
-        grid-template-areas: "cs1" "cs2s";
-        overflow-x: auto;
-        white-space: nowrap;
-        max-width: 100%;
-    }
+
 
     /* Footer */
 
