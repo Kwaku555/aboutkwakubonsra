@@ -541,7 +541,8 @@ ul {
     padding: 10px 20px;
     border-radius: var(--Border-Radius-Small);
     cursor: pointer;
-    
+    /* box-shadow: var(--BOX-SHADOW); */
+     
 }
 
 .btn-primary,
@@ -559,7 +560,6 @@ ul {
     color: var(--TertiaryBase);
     background-color: var(--GreyBase);
     border: 2px solid var(--GreyBase);
-   
 }
 
 
@@ -597,16 +597,15 @@ ul {
 .btn-secondary-outline,
 .btn-secondary-outline:link,
 .btn-secondary-outlilne:visited {
-    color: var(--GreyTint);
-    background-color: var(--GreyBase);
-    border: 2px solid var(--GreyTint);
+    color: var(--PrimaryBase);
+    box-shadow: var(--BOX-SHADOW);
+
 }
 
 .btn-secondary-outline:active,
 .btn-secondary-outline:hover {
-    color: var(--GreyShade);
-    background-color: var(--GreyBase);
-    border: 2px solid var(--GreyBase);
+    opacity: 0.6;
+
 }
 
 .highlight {
