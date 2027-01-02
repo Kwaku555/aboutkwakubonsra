@@ -1,0 +1,119 @@
+html {
+    font-size: 62.5%;
+    scroll-behavior:smooth;
+    scroll-padding-top: 30rem;
+}
+
+img,
+canvas,
+video,
+svg {
+    display: block;
+}
+
+input,
+textarea,
+button,
+label {
+    font: inherit;
+    resize: none;
+    outline: none;
+    
+    
+}
+
+table,tr,th,td {
+    border: 1px solid;
+    border-collapse: separate;
+    padding: 0.2rem;
+    text-align: left;
+    overflow: auto; 
+    width: 100%;
+    
+
+}
+
+
+body {
+    line-height: var(--line-height-normal);
+    font-weight: var(--font-weight-normal);
+    font-family: var(--font-family);
+    color: var(--tertiaryBase);
+    background-color: var(--PrimaryShade);
+    background-image: radial-gradient(var(--SecondaryBase),var(--PrimaryShade));
+    
+}
+
+h1,h2,h3,h4 {
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+    letter-spacing: var(--letter-spacing-tight);
+    
+}
+
+h1 {
+    font-size: 6.2rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 4.8rem;
+    text-align: center;
+      
+}
+
+h3 {
+    font-size: 4rem;
+    
+}
+
+ h4 {
+    font-size: 3.2rem;
+    text-align: center;
+} 
+
+
+p {
+    font-size: 2rem;
+    text-align: center;
+    
+}
+
+a {
+    text-decoration:none;
+    font-size: 1.6rem;
+    
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.form label,
+.form input, 
+.form textarea,
+.formbutton {
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 2rem;
+    outline: none;
+ 
+
+}
+
+.form input:focus {
+    outline: none;
+    
+  
+}
+
+
+
+
+/*  __ BACK TO TOP __ */
+.back-to-top {
+    margin: 4rem;
+}

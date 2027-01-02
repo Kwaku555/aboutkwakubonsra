@@ -1,0 +1,86 @@
+/* BUTTONS */
+
+.btn {
+    font-weight: var(--font-weight-normal);
+    font-size: 1.6rem;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: var(--Border-Radius-Small);
+    cursor: pointer;
+    /* box-shadow: var(--BOX-SHADOW); */
+     
+}
+
+.btn-primary,
+.btn-primary:link, 
+.btn-primary:visited {
+    color: var(--TertiaryBase);
+    background-color: var(--GreyShade);
+    border: 2px solid var(--GreyShade);
+    opacity: 0.5;
+    
+}
+
+.btn-primary:hover,
+.btn-primary:active {
+    color: var(--TertiaryBase);
+    background-color: var(--GreyBase);
+    border: 2px solid var(--GreyBase);
+}
+
+
+.btn-primary-outline,
+.btn-primary-outline:link,
+.btn-primary-outline:visited {
+    color: var(--SecondaryBase);
+    background-color: var(--TertiaryBase);
+    border: 2px solid var(--SecondaryBase);
+}
+
+.btn-primary-outline:hover,
+.btn-primary-outline:active {
+    color: var(--GreyShade);
+    background-color: var(--SecondaryBase);
+    border: 2px solid var(--GreyShade);
+
+}
+
+.btn-secondary,
+.btn-secondary:link,
+.btn-secondary:visited {
+    color: var(--GreyBase);
+    background-color: var(--GreyShade);
+    border: 2px solid var(--GreyShade);
+}
+
+.btn-secondary:active,
+.btn-secondary:hover {
+    color: var(--GreyBase);
+    background-color: var(--GreyTint);
+    border: 2px solid var(--GreyTint);
+}
+
+.btn-secondary-outline,
+.btn-secondary-outline:link,
+.btn-secondary-outlilne:visited {
+    color: var(--PrimaryBase);
+    box-shadow: var(--BOX-SHADOW);
+
+}
+
+.btn-secondary-outline:active,
+.btn-secondary-outline:hover {
+    opacity: 0.6;
+
+}
+
+/* HIGHLIGHT */
+
+.highlight {
+    display: inline-block;
+    color: #8b572a;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 0.03rem;
+
+}

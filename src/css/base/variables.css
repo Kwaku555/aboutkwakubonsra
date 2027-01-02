@@ -1,0 +1,57 @@
+:root {
+
+    /* ____Font Size */
+    --text-sm   : 1.2rem ;
+    --text-base : 1.6rem;
+    --text-md   : 2rem;
+    --text-l    : 2.4rem;
+    --text-xl   : 3.2rem;
+    --text-xxl  : 4rem; 
+    --text-xxxl : 4.8rem;
+    --text-xxxxl: 6.2rem;
+
+
+    /* ____Font Weight */
+    --font-weight-normal : 400;
+    --font-weight-bold   : 700;
+
+    /* ____Line Height */
+    --line-height-tight : 1.2;
+    --line-height-normal: 1.5;
+
+    /* ____Letter Spacing */
+    --letter-spacing-tight : -2px;
+
+    /* ____Font Family */
+    --font-family : "Poppins", sans-serif;
+    --font-family-alt: "Playfair Display", serif;
+
+
+    /* ____Colors */
+    --PrimaryBase: #fff;
+    --PrimaryTint: #e6e6e6;
+    --PrimaryShade: #ccc;
+    
+    --SecondaryBase: #f5f5f5;
+    --SecondaryTint: #ddd;
+    --SecondaryShade: #c4c4c4;
+    
+    --tertiaryBase: #000;
+    --tertiaryTint: #333;
+    --tertiaryShade: #4d4d4d;
+    
+    --GreyBase: #808080;
+    --GreyTint: #999;
+    --GreyShade: #b3b3b3;
+
+    --BGCOLOR: #21252920;
+    --ALT-BGCOLOR: #f5f5f5;
+
+
+    /* ____ Borders  */
+    --Border-Radius-Small: 4px;
+    --Border-Radius-Medium: 8px;
+    --Border-Radius-Large: 20px;
+    --BOX-SHADOW: 0px 2px 4px rgba(0, 0, 0, .1), 0px 8px 16px rgba(0, 0, 0, .1);
+
+}
